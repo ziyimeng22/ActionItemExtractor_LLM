@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.venv/
+venv/
+
+# Database
+data/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
